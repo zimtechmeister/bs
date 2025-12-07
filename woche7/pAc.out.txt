@@ -1,0 +1,3 @@
+Text Child: 6241
+Text Parent: 18723
+Text Child: -1
